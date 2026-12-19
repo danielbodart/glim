@@ -1,0 +1,9 @@
+{
+  "version": "0.21.12",
+  "assets": {
+    "x86_64-linux": {
+      "url": "https://github.com/danielbodart/glim/releases/download/v0.21.12/glim-linux-x86_64.tar.gz",
+      "hash": "sha256-st8pSEP70TUttXNhPP0Vdd3vLXKZvlRShqX17poxVJ0="
+    }
+  }
+}
