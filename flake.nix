@@ -2,10 +2,10 @@
   description = "glim -- a Razer Blade's keyboard backlight, as an LED the desktop can drive";
 
   inputs = {
-    # nixos-26.05, as every one of danielbodart's flakes. A default rather
+    # nixos-unstable, as every one of danielbodart's flakes. A default rather
     # than a constraint: `follows` it onto your own nixpkgs. The package is
     # a release tarball, fetched and laid out, so it needs little from it.
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   };
 
   outputs =

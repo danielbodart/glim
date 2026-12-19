@@ -1,6 +1,6 @@
 # Every dependency moves once a week, in the window all of danielbodart's
 # repositories share: Sunday 21:23 UTC, two hours before nix-config takes its
-# own inputs on the same nixos-26.05. Its glim is a release's tarball, pinned
+# own inputs on the same nixos-unstable. Its glim is a release's tarball, pinned
 # by tag (flake.nix), so nothing here is built for it. What moves: every
 # flake input, and each tool in mise.toml to the latest patch of its minor
 # (a minor moves by hand), and any build.zig.zon dependency to its
